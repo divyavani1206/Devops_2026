@@ -1,0 +1,83 @@
+What is Linux?
+
+Linux is an Operating System, just like Windows.
+
+Think of it like this:
+
+Laptop
+        ↓
+Operating System
+        ↓
+Applications
+
+Examples:
+
+Windows 11
+Ubuntu Linux
+macOS
+
+All of them are operating systems.
+
+Why Do Companies Use Linux?
+
+This is one of the most common interview questions.
+
+Here are the key reasons:
+
+1. Stability
+
+Linux servers can run for months without needing a restart.
+
+For example, an AWS EC2 Linux server hosting an application can stay online continuously while receiving security updates with minimal interruption.
+
+2. Security
+
+Linux has a strong permission model and is generally targeted less by malware than consumer Windows systems.
+
+That's one reason cloud providers and enterprises rely heavily on it.
+
+3. Performance
+
+Linux typically uses fewer system resources than Windows.
+
+This means more CPU and memory are available for your applications.
+
+4. Cloud
+
+Most cloud infrastructure runs Linux.
+
+Whether it's:
+
+AWS EC2
+Kubernetes worker nodes
+Docker containers
+
+Linux is the standard environment.
+
+5. Free and Open Source
+
+Companies don't have to pay Windows Server licensing costs for many Linux distributions.
+
+That makes Linux attractive for large-scale deployments.
+
+Where Does Linux Fit in DevOps?
+
+Let's follow the journey of an application:
+
+Developer writes code
+          ↓
+GitHub
+          ↓
+Jenkins builds the application
+          ↓
+Docker packages it
+          ↓
+Kubernetes deploys it
+          ↓
+AWS EC2 Linux Server runs it
+
+Notice something?
+
+The final application usually runs on Linux.
+
+That's why Linux is a foundational skill for DevOps engineers.
